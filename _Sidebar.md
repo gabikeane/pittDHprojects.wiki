@@ -1,4 +1,4 @@
 # Contents
 
-[Home](_Home)
-[Instructors](_Instructors)
+* [Home](_Home)
+* [Instructors](_Instructors)
