@@ -1,1 +1,4 @@
-This is a practice sidebar for our Wiki.
+# Contents
+
+[Home](_Home)
+[Instructors](_Instructors)
