@@ -1,0 +1,1 @@
+This is a practice sidebar for our Wiki.
